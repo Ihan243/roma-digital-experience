@@ -27,7 +27,7 @@ export default function Page() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Buscar en Google Maps
+            Ver en Google Maps
           </a>
         </div>
         <div className="panel">

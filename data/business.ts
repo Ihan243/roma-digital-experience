@@ -1,14 +1,16 @@
-const address = "Ameca, Jalisco";
+const place = "Ameca, Jalisco";
+const address = `Mariano Matamoros 39, Centro, 46600 ${place}, México`;
 export const business = {
   name: "ROMA — Aromas y Sabores",
-  place: address,
+  place,
   address,
   phone: "+52 384 109 4110",
   tel: "tel:+523841094110",
   timezone: "America/Mexico_City",
   directions:
     "https://www.google.com/maps/search/?api=1&query=" +
-    encodeURIComponent(`ROMA Aromas y Sabores, ${address}, México`),
+    encodeURIComponent(`ROMA Aromas y Sabores, ${address}`) +
+    "&query_place_id=ChIJn9cdj1B3JoQRK_KAsiAN3zY",
   social: [
     ["Instagram", "https://www.instagram.com/roma_aromasysabores/"],
     [

@@ -236,7 +236,7 @@ export default function Home() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Buscar en Maps
+                Ver en Google Maps
               </a>
               <Link className="under" href="/ubicaciones">
                 Ver horarios y ubicación
@@ -246,10 +246,14 @@ export default function Home() {
           <div className="location-card">
             <MapPin size={28} aria-hidden="true" />
             <h3>{business.place}</h3>
-            <p>
-              Mapa interactivo preparado para integrar coordenadas exactas una
-              vez confirmadas por el restaurante.
-            </p>
+            <a
+              className="under"
+              href={business.directions}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Mariano Matamoros 39, Centro
+            </a>
           </div>
         </div>
       </section>
