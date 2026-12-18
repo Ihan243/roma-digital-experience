@@ -133,7 +133,7 @@ test("Consulta ficticia, menú QR y página 404", async ({ page }) => {
   );
   await page.goto("/ubicaciones");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-    "Visítanos en San Martín.",
+    "Visítanos en Ameca.",
   );
   await page.goto("/ruta-inexistente");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(

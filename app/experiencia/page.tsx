@@ -4,7 +4,7 @@ import { Photo } from "@/components/editorial";
 export const metadata = {
   title: "La experiencia",
   description:
-    "Conoce el espacio, el patio, la cocina y la identidad gráfica de ROMA en San Martín de Hidalgo desde 2012.",
+    "Conoce el espacio, el patio, la cocina y la identidad gráfica de ROMA en Ameca, Jalisco desde 2012.",
 };
 
 export default function Page() {
@@ -20,7 +20,7 @@ export default function Page() {
             <h1>Más que una mesa.</h1>
             <p className="hero-copy">
               Aromas, sabores y momentos que enriquecen el alma en el corazón de
-              San Martín de Hidalgo, Jalisco.
+              Ameca, Jalisco.
             </p>
             <div className="actions">
               <Link className="btn light" href="/menu">
@@ -171,7 +171,7 @@ export default function Page() {
 
       <section className="ink">
         <div className="wrap section final-cta">
-          <p className="kicker">Visítanos en San Martín de Hidalgo</p>
+          <p className="kicker">Visítanos en Ameca, Jalisco</p>
           <h2>Los buenos momentos tienen sabor.</h2>
           <div className="actions centered">
             <Link className="btn light" href="/menu">

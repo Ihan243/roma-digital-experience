@@ -64,7 +64,7 @@ export default function Home() {
             <span className="mosaic" aria-hidden="true" />
             Buena comida. Buenos momentos. Mucha personalidad.
           </div>
-          <span className="kicker">San Martín de Hidalgo</span>
+          <span className="kicker">Ameca, Jalisco</span>
         </div>
       </div>
 
@@ -205,8 +205,8 @@ export default function Home() {
       <section className="ivory">
         <div className="wrap section location-split">
           <div>
-            <p className="kicker">San Martín de Hidalgo, Jalisco</p>
-            <h2>Nos vemos en San Martín.</h2>
+            <p className="kicker">Ameca, Jalisco</p>
+            <h2>Nos vemos en Ameca.</h2>
             <div className="location-meta">
               <p>
                 <strong>Dirección</strong>
@@ -236,7 +236,7 @@ export default function Home() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Cómo llegar
+                Buscar en Maps
               </a>
               <Link className="under" href="/ubicaciones">
                 Ver horarios y ubicación
@@ -245,7 +245,7 @@ export default function Home() {
           </div>
           <div className="location-card">
             <MapPin size={28} aria-hidden="true" />
-            <h3>San Martín de Hidalgo · Av. Juárez #135</h3>
+            <h3>{business.place}</h3>
             <p>
               Mapa interactivo preparado para integrar coordenadas exactas una
               vez confirmadas por el restaurante.

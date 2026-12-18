@@ -1,21 +1,16 @@
-const address =
-  "Av. Juárez #135, planta alta, San Martín de Hidalgo, Jalisco, México, C.P. 46770.";
+const address = "Ameca, Jalisco";
 export const business = {
   name: "ROMA — Aromas y Sabores",
-  place: "San Martín de Hidalgo, Jalisco",
+  place: address,
   address,
   phone: "+52 384 109 4110",
   tel: "tel:+523841094110",
   timezone: "America/Mexico_City",
   directions:
     "https://www.google.com/maps/search/?api=1&query=" +
-    encodeURIComponent(address),
+    encodeURIComponent(`ROMA Aromas y Sabores, ${address}, México`),
   social: [
     ["Instagram", "https://www.instagram.com/roma_aromasysabores/"],
-    [
-      "Facebook · Pizza Roma San Martín",
-      "https://www.facebook.com/PIZZAROMASANMARTIN",
-    ],
     [
       "Facebook · Roma Pizzería Trendy",
       "https://www.facebook.com/ROMAPIZZERIATRENDY",

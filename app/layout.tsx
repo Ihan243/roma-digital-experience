@@ -30,12 +30,12 @@ import { demo } from "@/data/business";
 export const metadata: Metadata = {
   title: { default: "ROMA — Aromas y Sabores", template: "%s | ROMA" },
   description:
-    "Conoce la carta, el patio y los sabores de ROMA en San Martín de Hidalgo, Jalisco.",
+    "Conoce la carta, el patio y los sabores de ROMA en Ameca, Jalisco.",
   robots: { index: demo.indexable, follow: demo.indexable },
   icons: { icon: "/brand/roma-medallion.webp" },
   openGraph: {
     title: "ROMA — Aromas y Sabores",
-    description: "La carta y el espacio de ROMA en San Martín de Hidalgo.",
+    description: "La carta y el espacio de ROMA en Ameca, Jalisco.",
     locale: "es_MX",
     type: "website",
   },

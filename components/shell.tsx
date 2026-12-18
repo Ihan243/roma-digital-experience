@@ -112,7 +112,7 @@ export function Footer() {
           <div>
             <Logo />
             <p>Aromas y sabores que enriquecen el alma.</p>
-            <p className="caption-light">Est. 2012 · San Martín de Hidalgo, Jalisco.</p>
+            <p className="caption-light">Est. 2012 · Ameca, Jalisco.</p>
           </div>
           <nav aria-label="Al pie de la página">
             {nav.map(([n, u]) => (
@@ -134,7 +134,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Cómo llegar en Google Maps
+                Buscar en Google Maps
               </a>
             </div>
           </div>

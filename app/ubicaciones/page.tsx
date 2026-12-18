@@ -5,14 +5,14 @@ import { Photo } from "@/components/editorial";
 export const metadata = {
   title: "Ubicación y contacto",
   description:
-    "Dirección, teléfono de referencia, servicios disponibles y horarios por confirmar de ROMA en San Martín de Hidalgo, Jalisco.",
+    "Dirección, teléfono de referencia, servicios disponibles y horarios por confirmar de ROMA en Ameca, Jalisco.",
 };
 
 export default function Page() {
   return (
     <div className="wrap page">
       <p className="kicker">Ubicación y contacto</p>
-      <h1>Visítanos en San Martín.</h1>
+      <h1>Visítanos en Ameca.</h1>
       <div className="detail-grid">
         <div>
           <div className="photobox">
@@ -27,7 +27,7 @@ export default function Page() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Cómo llegar en Google Maps
+            Buscar en Google Maps
           </a>
         </div>
         <div className="panel">
